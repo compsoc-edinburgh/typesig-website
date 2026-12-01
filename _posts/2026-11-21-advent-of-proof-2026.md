@@ -13,9 +13,10 @@ Each day from 12th of December to the 23rd, we will release a theorem that you m
 
 Regardless of whether you are just getting started or experienced with theorem proving, we hope there is something interesting to think about in the problem set. The writers of each of our problems will be credited in the description when they are published each day.
 
-You must have a [Discord][discord-site] account to authenticate with the site. This is used for scoring and leaderboard purposes. We also have a discussion channel for the competition in [our Discord server][discord], so feel free to join in the discussion over there!
+You must have a [Discord][discord-site] account to track your score and access the leaderboard. The only permission that we ask of you is to see your Discord username, avatar and banner.
+There is also a view-only mode, where no submission will be requested, accessible without a Discord login.
 
-For practice, you can try the problems from Advent of Proof 2023 at [https://homepages.inf.ed.ac.uk/loconno/][aop-2023].
+For practice, you can try the problems from Advent of Proof 2023 at [https://homepages.inf.ed.ac.uk/loconno/][aop-2023] (requires a Discord login).
 
 Good luck and have fun!
 
