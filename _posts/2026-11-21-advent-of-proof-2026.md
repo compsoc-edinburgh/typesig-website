@@ -7,6 +7,12 @@ tags: lean agda events
 featured: false
 ---
 
+## UPDATE 11/12/2027
+
+Advent of Proof is starting tomorrow! Challenges will be releasing at 06:00 UTC every day, and you can find them at [https://typesig.tardis.ac/aop-2026/][aop-2026]!
+
+---
+
 TypeSig is pleased to announce that Advent of Proof is back this year.
 
 Each day from 12th of December to the 23rd, we will release a theorem that you must formalise and prove using either Lean or Agda (your choice!). Each problem is accompanied with a description, and hints if you get stuck. Depending on how fast you solve it and how many hints you use, you will score points on our leaderboard to battle it out for pride and glory. There will be prizes for the top scoring University of Edinburgh students.
@@ -21,6 +27,7 @@ For practice, you can try the problems from Advent of Proof 2023 at [https://hom
 Good luck and have fun!
 
 [aop-2023]: https://homepages.inf.ed.ac.uk/loconno/
+[aop-2026]: https://typesig.tardis.ac/aop-2026/
 [discord-site]: https://discord.gg
 [discord]: {{site.social.discord}}
 
